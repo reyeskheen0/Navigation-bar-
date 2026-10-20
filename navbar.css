@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
+@media (max-width:880px){
+    .navbar {
+        backdrop-filter: none;
+    }
+    .nav-container .navbar-menu {
+        flex-direction: column;
+        position:absolute;
+        top:0;
+        right:0;
+        padding:5rem 1.5rem;
+        margin:0;
+        width:15rem;
+        height:82vh;
+        justify-content: flex-start;
+        align-items: flex-start;
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        box-shadow: 1px 1px 2px 8px rgba(0, 0, 0, 0.452);
+    }
+
+    .navbar-Toggle {
+        display:block!important;
+        z-index:999;
+    }
+    .navbar .nav-container .navbar-menu {
+        display: none;
+    }
+    .navbar .nav-container .navbar-menu.active {
+        display: flex;
+    }
+}
+body {
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    background: url(https://coolbackgrounds.io/images/samuel-zeller-medium-b832fe04.jpg);
+    font-family: 'Libre Baskerville', serif;
+    background-size:cover;
+    height:100vh;
+}
+.navbar {
+    position:sticky;
+    display:flex;
+    width:100%;
+    justify-content: center;
+    align-items: center;
+    z-index:999;
+    height:5rem;
+    backdrop-filter: blur(10px);
+    box-shadow:1px 5px 2px 2px rgba(0, 0, 0, 0.452);
+}
+.nav-container {
+    display:flex;
+    width:100%;
+    justify-content: space-between;
+    align-items: center;
+    padding:0px 2rem;
+}
+.navbar-menu {
+    display: flex;
+    gap:5rem;
+    list-style-type: none;
+    justify-content: flex-start;
+    align-items: center;
+    transition: all 0.7s ease;
+}
+a {
+    text-decoration: none;
+    color:rgb(255, 255, 255);
+    text-shadow: 2px 4px 2px rgb(0, 0, 0);
+}
+a:hover {
+    color:rgba(0, 0, 0, 0.438);
+    text-shadow:none;
+    transition: color 0.2s ease;
+}
+.navbar-Logo {
+    font-size: 1.5rem;
+}
+.navbar-Toggle {
+    display:none;
+    background:transparent;
+    border:none;
+    cursor:pointer;
+    padding:6px;
+
+}
+.bar {
+    box-shadow:1px 3px 2px 1px rgba(0, 0, 0, 0.452);
+    display:block;
+    width:25px;
+    height:5px;
+    z-index:999;
+    background:white;
+    margin-top:0.3rem;
+}
